@@ -1,0 +1,11 @@
+C:\Users\Eblan\Desktop\pr12_up\bin\Debug\pr12_up.exe.config
+C:\Users\Eblan\Desktop\pr12_up\bin\Debug\pr12_up.exe
+C:\Users\Eblan\Desktop\pr12_up\bin\Debug\pr12_up.pdb
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.csproj.AssemblyReference.cache
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.Form1.resources
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.Properties.Resources.resources
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.csproj.GenerateResource.cache
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.csproj.CoreCompileInputs.cache
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.exe
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.pdb
+C:\Users\Eblan\Desktop\pr12_up\obj\Debug\pr12_up.exe.config
